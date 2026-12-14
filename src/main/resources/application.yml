@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: userservice
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fitness
+    username: root
+    password: 0408
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
